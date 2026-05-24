@@ -1,0 +1,64 @@
+{
+  "categories": [
+    {
+      "id": "business",
+      "label": "Business & Markets",
+      "keywords": [
+        "stock", "nasdaq", "nyse", "earnings", "revenue", "market cap",
+        "share price", "acquisition", "merger", "ipo", "public offering",
+        "quarterly results", "commodity price", "trade deal", "tariff",
+        "joint venture", "divestiture", "spinoff", "plant closure",
+        "funding", "investment", "capex", "project finance", "grant",
+        "raise", "round", "venture capital", "vc", "private equity",
+        "backed", "financing", "bond", "loan", "subsidy", "incentive",
+        "layoff", "hiring", "ceo", "cfo", "executive", "leadership",
+        "headcount", "restructure", "union", "strike", "appointment",
+        "job cuts", "appoints", "steps down", "departs", "names new"
+      ]
+    },
+    {
+      "id": "rnd",
+      "label": "R&D & Innovation",
+      "keywords": [
+        "research", "discovery", "innovation", "patent", "breakthrough",
+        "laboratory", "compound", "catalyst", "synthesis", "formulation",
+        "pilot plant", "process development", "new material", "novel process",
+        "fermentation", "extraction", "distillation", "reaction", "polymer",
+        "enzyme", "biosensor", "nanotechnology", "precision agriculture"
+      ]
+    },
+    {
+      "id": "regulatory",
+      "label": "Regulatory & Compliance",
+      "keywords": [
+        "epa", "osha", "reach", "regulation", "permit", "compliance",
+        "enforcement", "fine", "violation", "iso", "certification",
+        "environmental law", "ghs", "sds", "hazmat", "food safety",
+        "fda", "usda", "eu regulation", "directive", "ban", "approval",
+        "inspection", "audit", "recall", "warning letter"
+      ]
+    },
+    {
+      "id": "ai",
+      "label": "AI & Digitalization",
+      "keywords": [
+        "ai", "artificial intelligence", "machine learning", "deep learning",
+        "digital twin", "industry 4.0", "iot", "automation", "smart factory",
+        "predictive", "analytics", "algorithm", "neural network",
+        "robotics", "autonomous", "sensor", "cloud", "data platform",
+        "iiot", "scada", "mes", "erp integration", "generative ai"
+      ]
+    },
+    {
+      "id": "supply-chain",
+      "label": "Supply Chain & Operations",
+      "keywords": [
+        "supply chain", "logistics", "plant", "capacity", "shutdown",
+        "procurement", "raw material", "inventory", "distribution",
+        "manufacturing", "production", "throughput", "downtime",
+        "maintenance", "turnaround", "outage", "shortage", "delivery",
+        "freight", "warehouse", "feedstock", "offtake"
+      ]
+    }
+  ]
+}
